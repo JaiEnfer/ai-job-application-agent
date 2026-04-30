@@ -1,0 +1,90 @@
+[2026-04-27 20:35:54] Pipeline started
+[2026-04-27 20:35:55] Collect result: {'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}
+[2026-04-27 20:35:55] Score result: {'updated': 6, 'matched': 0, 'review': 0, 'low_match': 6}
+[2026-04-27 20:35:55] Material result: {'generated': 0, 'output_dir': 'output\\applications'}
+[2026-04-27 20:35:55] Pipeline finished successfully
+[2026-04-27 20:36:59] Pipeline started
+[2026-04-27 20:37:00] Collect result: {'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}
+[2026-04-27 20:37:00] Score result: {'updated': 6, 'matched': 0, 'review': 0, 'low_match': 6}
+[2026-04-27 20:37:00] Material result: {'generated': 0, 'output_dir': 'output\\applications'}
+[2026-04-27 20:37:00] Pipeline finished successfully
+[2026-04-27 20:40:31] Pipeline started
+[2026-04-27 20:40:32] Collect result: {'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}
+[2026-04-27 20:40:32] Score result: {'updated': 6, 'matched': 0, 'review': 0, 'low_match': 6}
+[2026-04-27 20:40:32] Material result: {'generated': 0, 'output_dir': 'output\\applications'}
+[2026-04-27 20:40:32] Pipeline finished successfully
+[2026-04-27 20:41:19] Pipeline started
+[2026-04-27 20:41:20] Collect result: {'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}
+[2026-04-27 20:41:20] Score result: {'updated': 6, 'matched': 0, 'review': 0, 'low_match': 6}
+[2026-04-27 20:41:20] Material result: {'generated': 0, 'output_dir': 'output\\applications'}
+[2026-04-27 20:41:20] Pipeline finished successfully
+[2026-04-27 20:41:52] Pipeline started
+[2026-04-27 20:41:52] Collect result: {'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}
+[2026-04-27 20:41:52] Score result: {'updated': 6, 'matched': 0, 'review': 0, 'low_match': 6}
+[2026-04-27 20:41:52] Material result: {'generated': 0, 'output_dir': 'output\\applications'}
+[2026-04-27 20:41:52] Pipeline finished successfully
+[2026-04-27 20:49:00] Pipeline started
+[2026-04-27 20:49:01] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}, {'source': 'RemoteOK', 'found': 99, 'saved': 0, 'skipped': 99}]}
+[2026-04-27 20:49:01] Score result: {'updated': 22, 'matched': 1, 'review': 0, 'low_match': 21}
+[2026-04-27 20:49:01] Material result: {'generated': 1, 'output_dir': 'output\\applications'}
+[2026-04-27 20:49:01] Pipeline finished successfully
+[2026-04-27 20:58:04] Pipeline started
+[2026-04-27 20:58:05] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}, {'source': 'RemoteOK', 'found': 99, 'saved': 0, 'skipped': 99}]}
+[2026-04-27 20:58:05] Score result: {'updated': 22, 'matched': 1, 'review': 0, 'low_match': 21}
+[2026-04-27 20:58:05] Material result: {'generated': 1, 'output_dir': 'output\\applications'}
+[2026-04-27 20:58:05] Pipeline finished successfully
+[2026-04-27 23:22:57] Pipeline started
+[2026-04-27 23:22:57] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'error': 'ConnectionError(MaxRetryError(\'HTTPSConnectionPool(host=\\\'www.arbeitnow.com\\\', port=443): Max retries exceeded with url: /api/job-board-api (Caused by NameResolutionError("HTTPSConnection(host=\\\'www.arbeitnow.com\\\', port=443): Failed to resolve \\\'www.arbeitnow.com\\\' ([Errno 11001] getaddrinfo failed)"))\'))'}, {'source': 'RemoteOK', 'error': 'ConnectionError(MaxRetryError(\'HTTPSConnectionPool(host=\\\'remoteok.com\\\', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("HTTPSConnection(host=\\\'remoteok.com\\\', port=443): Failed to resolve \\\'remoteok.com\\\' ([Errno 11001] getaddrinfo failed)"))\'))'}]}
+[2026-04-27 23:22:57] Score result: {'updated': 22, 'matched': 1, 'review': 0, 'low_match': 21}
+[2026-04-27 23:22:57] Material result: {'generated': 1, 'output_dir': 'output\\applications'}
+[2026-04-27 23:22:57] Pipeline finished successfully
+[2026-04-28 07:38:31] Pipeline started
+[2026-04-28 07:38:31] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}, {'source': 'RemoteOK', 'error': 'ConnectionError(MaxRetryError(\'HTTPSConnectionPool(host=\\\'remoteok.com\\\', port=443): Max retries exceeded with url: /api (Caused by NameResolutionError("HTTPSConnection(host=\\\'remoteok.com\\\', port=443): Failed to resolve \\\'remoteok.com\\\' ([Errno 11001] getaddrinfo failed)"))\'))'}]}
+[2026-04-28 07:38:31] Score result: {'updated': 22, 'matched': 1, 'review': 0, 'low_match': 21}
+[2026-04-28 07:38:31] Material result: {'generated': 1, 'output_dir': 'output\\applications'}
+[2026-04-28 07:38:31] Pipeline finished successfully
+[2026-04-28 12:52:41] Pipeline started
+[2026-04-28 12:52:41] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 6, 'skipped': 94}, {'source': 'RemoteOK', 'found': 99, 'saved': 1, 'skipped': 98}]}
+[2026-04-28 12:52:41] Score result: {'updated': 29, 'matched': 1, 'review': 2, 'low_match': 26}
+[2026-04-28 12:52:42] Material result: {'generated': 3, 'output_dir': 'output\\applications'}
+[2026-04-28 12:52:42] Pipeline finished successfully
+[2026-04-28 14:45:31] Pipeline started
+[2026-04-28 14:45:32] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 1, 'skipped': 99}, {'source': 'RemoteOK', 'found': 99, 'saved': 0, 'skipped': 99}]}
+[2026-04-28 14:45:33] Score result: {'updated': 30, 'matched': 1, 'review': 3, 'low_match': 26}
+[2026-04-28 14:45:34] Material result: {'generated': 4, 'output_dir': 'output\\applications'}
+[2026-04-28 14:45:34] Pipeline finished successfully
+[2026-04-28 17:53:08] Pipeline started
+[2026-04-28 17:53:11] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 3, 'skipped': 97}, {'source': 'RemoteOK', 'found': 99, 'saved': 0, 'skipped': 99}]}
+[2026-04-28 17:53:11] Score result: {'updated': 33, 'matched': 1, 'review': 3, 'low_match': 29}
+[2026-04-28 17:53:12] Material result: {'generated': 4, 'output_dir': 'output\\applications'}
+[2026-04-28 17:53:12] Pipeline finished successfully
+[2026-04-28 18:41:53] Pipeline started
+[2026-04-28 18:41:54] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 4, 'skipped': 96}, {'source': 'RemoteOK', 'found': 98, 'saved': 0, 'skipped': 98}]}
+[2026-04-28 18:41:54] Score result: {'updated': 37, 'matched': 1, 'review': 4, 'low_match': 32}
+[2026-04-28 18:41:54] Material result: {'generated': 5, 'output_dir': 'output\\applications'}
+[2026-04-28 18:41:54] Pipeline finished successfully
+[2026-04-29 12:41:55] Pipeline started
+[2026-04-29 12:41:57] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 5, 'skipped': 95}, {'source': 'RemoteOK', 'found': 97, 'saved': 0, 'skipped': 97}]}
+[2026-04-29 12:41:57] Score result: {'updated': 42, 'matched': 2, 'review': 4, 'low_match': 36}
+[2026-04-29 12:41:57] Material result: {'generated': 6, 'output_dir': 'output\\applications'}
+[2026-04-29 12:41:57] Pipeline finished successfully
+[2026-04-30 11:46:45] Pipeline started
+[2026-04-30 11:46:46] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 9, 'skipped': 91}, {'source': 'RemoteOK', 'found': 97, 'saved': 4, 'skipped': 93}]}
+[2026-04-30 11:46:46] Score result: {'updated': 55, 'matched': 3, 'review': 6, 'low_match': 46}
+[2026-04-30 11:46:46] Material result: {'generated': 9, 'output_dir': 'output\\applications'}
+[2026-04-30 11:46:46] Pipeline finished successfully
+[2026-04-30 12:41:54] Pipeline started
+[2026-04-30 12:41:55] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 0, 'skipped': 100}, {'source': 'RemoteOK', 'found': 97, 'saved': 1, 'skipped': 96}]}
+[2026-04-30 12:41:55] Score result: {'updated': 56, 'matched': 3, 'review': 6, 'low_match': 47}
+[2026-04-30 12:41:56] Material result: {'generated': 9, 'output_dir': 'output\\applications'}
+[2026-04-30 12:41:56] Pipeline finished successfully
+[2026-04-30 14:41:55] Pipeline started
+[2026-04-30 14:41:57] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 3, 'skipped': 97}, {'source': 'RemoteOK', 'found': 97, 'saved': 0, 'skipped': 97}]}
+[2026-04-30 14:41:57] Score result: {'updated': 59, 'matched': 3, 'review': 6, 'low_match': 50}
+[2026-04-30 14:41:58] Material result: {'generated': 9, 'output_dir': 'output\\applications'}
+[2026-04-30 14:41:58] Pipeline finished successfully
+[2026-04-30 16:41:54] Pipeline started
+[2026-04-30 16:41:55] Collect result: {'sources_checked': 2, 'results': [{'source': 'Arbeitnow', 'found': 100, 'saved': 1, 'skipped': 99}, {'source': 'RemoteOK', 'found': 97, 'saved': 0, 'skipped': 97}]}
+[2026-04-30 16:41:55] Score result: {'updated': 60, 'matched': 3, 'review': 7, 'low_match': 50}
+[2026-04-30 16:41:55] Material result: {'generated': 10, 'output_dir': 'output\\applications'}
+[2026-04-30 16:41:55] Pipeline finished successfully

@@ -1,0 +1,24 @@
+Jai Prakash
+Berlin, Germany
+prakashjai990@gmail.com
++49 176 32242903
+
+30 April 2026
+
+Hiring Manager
+dsb Deutsche Sanierungsberatung GmbH
+
+Subject: Application for (Junior) Fullstack Developer (m/w/d)
+
+Dear Hiring Manager,
+
+I am writing to apply for the (Junior) Fullstack Developer (m/w/d) position at dsb Deutsche Sanierungsberatung GmbH. I completed my MSc in Data Science in Germany and have hands-on experience building practical machine learning systems from data preprocessing and model training to API-based inference, monitoring, and reproducible deployment.
+
+My background aligns strongly with this role through my experience with sql, machine learning, postgresql, aws. In recent projects, I built a production-style ML monitoring service with FastAPI, prediction logging, data drift detection, alerts, Docker deployment, and automated testing. I also developed predictive maintenance and fraud detection systems using real-world datasets, model evaluation, API inference, and dashboarding.
+
+In addition to my technical skills, I bring experience communicating technical solutions clearly to business and engineering stakeholders. I am based in Berlin, eligible to work in Germany, and open to roles across Germany and the EU.
+
+I would welcome the opportunity to discuss how my machine learning and engineering background can contribute to your team.
+
+Kind regards,
+Jai Prakash

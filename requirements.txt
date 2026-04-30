@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+python-dotenv
+playwright
+beautifulsoup4
+requests
+pandas
+jinja2
+google-generativeai
+python-multipart
+reportlab
