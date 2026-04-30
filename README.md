@@ -5,8 +5,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green?logo=fastapi)
 ![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Automation](https://img.shields.io/badge/Automation-24%2F7-orange)
-
+![Automation](https://img.shields.io/badge/Automation-24%2F7-orange)![CI](https://github.com/JaiEnfer/ai-job-application-agent/actions/workflows/python-ci.yml/badge.svg)
 ---
 
 
